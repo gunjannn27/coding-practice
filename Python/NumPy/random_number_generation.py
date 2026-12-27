@@ -1,0 +1,10 @@
+import numpy as np
+numbers = np.random.randint(1, 101, size=10)
+print("Random Numbers:")
+print(numbers)
+print("Mean:", np.mean(numbers))
+print("Maximum:", np.max(numbers))
+print("Minimum:", np.min(numbers))
+decimals = np.random.rand(5)
+print("Random Decimal Numbers:")
+print(decimals)
